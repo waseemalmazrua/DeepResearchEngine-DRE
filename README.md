@@ -12,7 +12,7 @@ While this approach is simple, it has several limitations:
 
 This project adopts a **multi-agent architecture** where each agent has a single responsibility. Instead of one model doing everything, specialized agents collaborate through an orchestrator that controls the workflow and enforces validation before generating the final report.
 
-```text
+```text .
                 User
                   │
                   ▼
